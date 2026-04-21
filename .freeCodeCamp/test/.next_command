@@ -443,3 +443,10 @@ nano element.sh
 git add .
 git commit -m "feat: element script logic"
 git add .
+git commit -m "Initial commit"
+__vsc_prompt_cmd_original
+git commit -m "fix: rename columns"
+git commit -m "feat: add types table"
+git commit -m "fix: constraints and relations"
+git commit -m "feat: element.sh script"
+git add .
