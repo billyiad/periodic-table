@@ -441,3 +441,5 @@ git status
 __vsc_prompt_cmd_original
 nano element.sh
 git add .
+git commit -m "feat: element script logic"
+git add .
